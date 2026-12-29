@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:13:35-03:00",
+  "generated_at": "2026-12-29T07:15:47-03:00",
   "script_version": "20260928-first-model-buyers-v45",
   "source": "bigquery:mart_growth_us.dashboard_targets_header_raw,dashboard_targets_daily_raw,dashboard_targets_actual_daily_v,aquisicao_por_canal,sales_attributed_to_marketing_v",
   "rows": [
@@ -9226,8 +9226,8 @@
               "receita": 505.31
             },
             {
-              "canal": "E-mail/CRM",
-              "tipo": "crm",
+              "canal": "WhatsApp",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
@@ -9238,8 +9238,8 @@
               "receita": 0
             },
             {
-              "canal": "WhatsApp",
-              "tipo": "other",
+              "canal": "E-mail/CRM",
+              "tipo": "crm",
               "pedidos": 0,
               "receita": 0
             },
@@ -9285,14 +9285,14 @@
               "receita": 710
             },
             {
-              "canal": "E-mail/CRM",
-              "tipo": "crm",
+              "canal": "Outro atribuido",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Outro atribuido",
-              "tipo": "other",
+              "canal": "E-mail/CRM",
+              "tipo": "crm",
               "pedidos": 0,
               "receita": 0
             },
@@ -9338,15 +9338,15 @@
               "receita": 0
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
-              "pedidos": 1,
-              "receita": -447.3
-            },
-            {
               "canal": "Organico",
               "tipo": "organic",
               "pedidos": 0,
+              "receita": -447.3
+            },
+            {
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
+              "pedidos": 1,
               "receita": -447.3
             }
           ]
@@ -9486,43 +9486,43 @@
       "realizado_ate": "2026-08-31",
       "meta_investimento": 832037.5,
       "investimento_realizado": 826103.9,
-      "investimento_aquisicao": 87456.5125,
-      "sessoes_aquisicao": 38170,
-      "pedidos_aquisicao": 345,
-      "receita_aquisicao": 255011.82,
-      "novos_clientes_aquisicao": 249,
-      "cps_aquisicao": 2.291236901,
-      "roas_aquisicao": 2.915869987,
+      "investimento_aquisicao": 61544.82125,
+      "sessoes_aquisicao": 26054,
+      "pedidos_aquisicao": 240,
+      "receita_aquisicao": 178617.53,
+      "novos_clientes_aquisicao": 176,
+      "cps_aquisicao": 2.362202397,
+      "roas_aquisicao": 2.90223493,
       "canais_aquisicao": [
         {
           "canal": "Meta Ads 1",
-          "investimento": 51213.0825,
-          "sessoes": 15347,
-          "pedidos": 90,
-          "receita": 69699.76,
-          "novos_clientes": 71,
-          "cps": 3.33700935,
-          "roas": 1.360975684
+          "investimento": 36341.56125,
+          "sessoes": 10308,
+          "pedidos": 64,
+          "receita": 47529.98,
+          "novos_clientes": 49,
+          "cps": 3.525568612,
+          "roas": 1.307868412
         },
         {
           "canal": "Google Ads",
-          "investimento": 34534.53,
-          "sessoes": 13399,
-          "pedidos": 54,
-          "receita": 33408.65,
-          "novos_clientes": 43,
-          "cps": 2.577396074,
-          "roas": 0.967398427
+          "investimento": 24016.7,
+          "sessoes": 9043,
+          "pedidos": 39,
+          "receita": 24429.04,
+          "novos_clientes": 32,
+          "cps": 2.655833241,
+          "roas": 1.017168887
         },
         {
           "canal": "Outros",
-          "investimento": 1708.9,
-          "sessoes": 9424,
-          "pedidos": 201,
-          "receita": 151903.41,
-          "novos_clientes": 135,
-          "cps": 0.18133489,
-          "roas": 88.889583943
+          "investimento": 1186.56,
+          "sessoes": 6703,
+          "pedidos": 137,
+          "receita": 106658.51,
+          "novos_clientes": 95,
+          "cps": 0.177019245,
+          "roas": 89.88884675
         }
       ],
       "daily": [
@@ -9570,14 +9570,14 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 549
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 549
             },
@@ -9811,18 +9811,6 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
-              "canal": "Organico",
-              "tipo": "organic",
-              "pedidos": 1,
-              "receita": 0
-            },
-            {
-              "canal": "Outro atribuido",
-              "tipo": "other",
-              "pedidos": 0,
-              "receita": 0
-            },
-            {
               "canal": "Midia paga",
               "tipo": "paid",
               "pedidos": 0,
@@ -9835,15 +9823,27 @@
               "receita": 0
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 1,
-              "receita": -1255.18
+              "receita": 0
+            },
+            {
+              "canal": "Outro atribuido",
+              "tipo": "other",
+              "pedidos": 0,
+              "receita": 0
             },
             {
               "canal": "Nao atribuido",
               "tipo": "unmatched",
               "pedidos": 2,
+              "receita": -1255.18
+            },
+            {
+              "canal": "Direto",
+              "tipo": "other",
+              "pedidos": 1,
               "receita": -1255.18
             }
           ]
@@ -9892,14 +9892,14 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 2294.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 2294.1
             }
@@ -10074,6 +10074,12 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
+              "canal": "Midia paga",
+              "tipo": "paid",
+              "pedidos": 0,
+              "receita": 0
+            },
+            {
               "canal": "E-mail/CRM",
               "tipo": "crm",
               "pedidos": 0,
@@ -10086,20 +10092,14 @@
               "receita": 0
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
-              "pedidos": 0,
-              "receita": 0
-            },
-            {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 0,
               "receita": -1976.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 0,
               "receita": -1976.1
             }
@@ -10162,14 +10162,14 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 2045.7
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 2045.7
             },
@@ -10526,14 +10526,14 @@
           "canais_aquisicao": [],
           "canais_venda": [
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 0
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 1,
               "receita": 0
             }
@@ -10657,49 +10657,18 @@
           "realizado_pedidos": 105,
           "meta_investimento": 30904.37,
           "investimento_realizado": 24259.3,
-          "investimento_aquisicao": 25911.69125,
-          "sessoes_aquisicao": 12116,
-          "pedidos_aquisicao": 105,
-          "receita_aquisicao": 76394.29,
-          "novos_clientes_aquisicao": 73,
+          "investimento_aquisicao": null,
+          "sessoes_aquisicao": null,
+          "pedidos_aquisicao": null,
+          "receita_aquisicao": null,
+          "novos_clientes_aquisicao": null,
           "roas_meta": 4.21,
           "roas_realizado": 3.149072315,
-          "cps_aquisicao": 2.138634141,
-          "roas_aquisicao": 2.948255645,
+          "cps_aquisicao": null,
+          "roas_aquisicao": null,
           "receita_venda_canal": 2216.88,
           "pedidos_venda_canal": 4,
-          "canais_aquisicao": [
-            {
-              "canal": "Meta Ads 1",
-              "investimento": 14871.52125,
-              "sessoes": 5039,
-              "pedidos": 26,
-              "receita": 22169.78,
-              "novos_clientes": 22,
-              "cps": 2.951284233,
-              "roas": 1.490754014
-            },
-            {
-              "canal": "Google Ads",
-              "investimento": 10517.83,
-              "sessoes": 4356,
-              "pedidos": 15,
-              "receita": 8979.61,
-              "novos_clientes": 11,
-              "cps": 2.414561524,
-              "roas": 0.853751202
-            },
-            {
-              "canal": "Outros",
-              "investimento": 522.34,
-              "sessoes": 2721,
-              "pedidos": 64,
-              "receita": 45244.9,
-              "novos_clientes": 40,
-              "cps": 0.191966189,
-              "roas": 86.619634721
-            }
-          ],
+          "canais_aquisicao": [],
           "canais_venda": [
             {
               "canal": "Nao atribuido",
@@ -10852,8 +10821,8 @@
           ],
           "canais_venda": [
             {
-              "canal": "WhatsApp",
-              "tipo": "other",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 0,
               "receita": 0
             },
@@ -10864,20 +10833,20 @@
               "receita": 0
             },
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "WhatsApp",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 0,
               "receita": -377.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": -377.1
             }
@@ -11248,14 +11217,14 @@
               "receita": 457.5
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "E-mail/CRM",
+              "tipo": "crm",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "E-mail/CRM",
-              "tipo": "crm",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             }
@@ -11387,14 +11356,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 2,
               "receita": 1037
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 2,
               "receita": 1037
             },
@@ -11532,14 +11501,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 3,
               "receita": 793.35
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 3,
               "receita": 793.35
             }
@@ -11632,14 +11601,14 @@
               "receita": 0
             },
             {
-              "canal": "WhatsApp",
-              "tipo": "other",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "WhatsApp",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             }
@@ -11771,20 +11740,20 @@
           ],
           "canais_venda": [
             {
-              "canal": "Outro atribuido",
-              "tipo": "other",
-              "pedidos": 1,
-              "receita": 1098
-            },
-            {
               "canal": "Nao atribuido",
               "tipo": "unmatched",
               "pedidos": 1,
               "receita": 1098
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Outro atribuido",
+              "tipo": "other",
+              "pedidos": 1,
+              "receita": 1098
+            },
+            {
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
@@ -11795,8 +11764,8 @@
               "receita": 0
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             }
@@ -12073,14 +12042,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 602.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 602.1
             }
@@ -12716,26 +12685,26 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
-              "pedidos": 1,
-              "receita": 357.84
-            },
-            {
               "canal": "Direto",
               "tipo": "other",
               "pedidos": 1,
               "receita": 357.84
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
-              "pedidos": 0,
-              "receita": 0
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
+              "pedidos": 1,
+              "receita": 357.84
             },
             {
               "canal": "Organico",
               "tipo": "organic",
+              "pedidos": 0,
+              "receita": 0
+            },
+            {
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             }
@@ -12867,14 +12836,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 549
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 1,
               "receita": 549
             },
@@ -13138,14 +13107,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 1,
               "receita": 447
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 447
             },
@@ -13788,14 +13757,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 647.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 1,
               "receita": 647.1
             },
@@ -14260,14 +14229,14 @@
               "receita": 222
             },
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Outro atribuido",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Outro atribuido",
-              "tipo": "other",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 0,
               "receita": 0
             }
@@ -14442,14 +14411,14 @@
               "receita": 647.1
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Outro atribuido",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Outro atribuido",
-              "tipo": "other",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             }
@@ -14707,14 +14676,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 1,
               "receita": 447
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 447
             },
@@ -14915,14 +14884,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 647.1
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 647.1
             }
@@ -15135,14 +15104,14 @@
               "receita": 402.57
             },
             {
-              "canal": "Outro atribuido",
-              "tipo": "other",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Outro atribuido",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             }
@@ -15233,14 +15202,14 @@
               "receita": 849.46
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             },
@@ -15461,14 +15430,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 447.01
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 447.01
             },
@@ -15489,12 +15458,12 @@
       "modelo_id": null,
       "linha": null,
       "meta_receita": 8000003.24,
-      "realizado_receita": 6611541.33,
+      "realizado_receita": 6610588.23,
       "meta_pedidos": 13333,
-      "realizado_pedidos": 12431,
+      "realizado_pedidos": 12429,
       "meta_pares": null,
       "realizado_pares": null,
-      "atingimento": 0.826442,
+      "atingimento": 0.826323,
       "goal_scope": "shopify_geral",
       "version_id": "2026-11_shopify_geral_published_20261127175556",
       "month_label": "Novembro 2026",
@@ -15505,31 +15474,31 @@
       "investimento_realizado": 1550147.11,
       "investimento_aquisicao": 1707449.545,
       "sessoes_aquisicao": 808594,
-      "pedidos_aquisicao": 12431,
-      "receita_aquisicao": 6611541.33,
-      "novos_clientes_aquisicao": 7690,
+      "pedidos_aquisicao": 12429,
+      "receita_aquisicao": 6610588.23,
+      "novos_clientes_aquisicao": 7688,
       "cps_aquisicao": 2.11162777,
-      "roas_aquisicao": 3.872173763,
+      "roas_aquisicao": 3.871615562,
       "canais_aquisicao": [
         {
           "canal": "Meta Ads 1",
           "investimento": 1264599.9,
           "sessoes": 435613,
-          "pedidos": 4211,
-          "receita": 2173939.55,
-          "novos_clientes": 3168,
+          "pedidos": 4210,
+          "receita": 2173480.55,
+          "novos_clientes": 3167,
           "cps": 2.903035263,
-          "roas": 1.719073005
+          "roas": 1.718710044
         },
         {
           "canal": "Outros",
           "investimento": 179572.26,
           "sessoes": 248742,
-          "pedidos": 7325,
-          "receita": 3929384.72,
-          "novos_clientes": 4093,
+          "pedidos": 7324,
+          "receita": 3928890.62,
+          "novos_clientes": 4092,
           "cps": 0.72192175,
-          "roas": 21.881913832
+          "roas": 21.879162294
         },
         {
           "canal": "Meta Ads 2",
@@ -15855,14 +15824,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 1,
               "receita": 647.1
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 647.1
             }
@@ -15941,28 +15910,16 @@
           ],
           "canais_venda": [
             {
-              "canal": "Direto",
-              "tipo": "other",
-              "pedidos": 5,
-              "receita": 2731.71
-            },
-            {
               "canal": "Nao atribuido",
               "tipo": "unmatched",
               "pedidos": 5,
               "receita": 2731.71
             },
             {
-              "canal": "Outro atribuido",
+              "canal": "Direto",
               "tipo": "other",
-              "pedidos": 0,
-              "receita": 0
-            },
-            {
-              "canal": "E-mail/CRM",
-              "tipo": "crm",
-              "pedidos": 0,
-              "receita": 0
+              "pedidos": 5,
+              "receita": 2731.71
             },
             {
               "canal": "Organico",
@@ -15973,6 +15930,18 @@
             {
               "canal": "Midia paga",
               "tipo": "paid",
+              "pedidos": 0,
+              "receita": 0
+            },
+            {
+              "canal": "Outro atribuido",
+              "tipo": "other",
+              "pedidos": 0,
+              "receita": 0
+            },
+            {
+              "canal": "E-mail/CRM",
+              "tipo": "crm",
               "pedidos": 0,
               "receita": 0
             }
@@ -16051,14 +16020,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 2,
               "receita": 670.55
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 2,
               "receita": 670.55
             },
@@ -16228,14 +16197,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 704
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 704
             }
@@ -16583,14 +16552,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 1792.25
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 1,
               "receita": 1792.25
             },
@@ -16678,20 +16647,20 @@
         {
           "data": "2026-11-14",
           "meta_receita": 236800.1,
-          "realizado_receita": 129405.98,
+          "realizado_receita": 128911.88,
           "meta_pedidos": 395,
-          "realizado_pedidos": 244,
+          "realizado_pedidos": 243,
           "meta_investimento": 45894.45,
           "investimento_realizado": 30344.04,
           "investimento_aquisicao": 33566.44875,
           "sessoes_aquisicao": 21699,
-          "pedidos_aquisicao": 244,
-          "receita_aquisicao": 129405.98,
-          "novos_clientes_aquisicao": 141,
+          "pedidos_aquisicao": 243,
+          "receita_aquisicao": 128911.88,
+          "novos_clientes_aquisicao": 140,
           "roas_meta": 5.16,
-          "roas_realizado": 4.264625936,
+          "roas_realizado": 4.248342673,
           "cps_aquisicao": 1.546912242,
-          "roas_aquisicao": 3.855218077,
+          "roas_aquisicao": 3.840498021,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
@@ -16709,11 +16678,11 @@
               "canal": "Outros",
               "investimento": 2749.55,
               "sessoes": 5397,
-              "pedidos": 125,
-              "receita": 60975.59,
-              "novos_clientes": 58,
+              "pedidos": 124,
+              "receita": 60481.49,
+              "novos_clientes": 57,
               "cps": 0.509458959,
-              "roas": 22.176570712
+              "roas": 21.996868578
             },
             {
               "canal": "Meta Ads 2",
@@ -17138,14 +17107,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 4,
               "receita": 1815.21
             },
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 4,
               "receita": 1815.21
             },
@@ -17376,14 +17345,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 1,
               "receita": 397
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 1,
               "receita": 397
             },
@@ -17468,14 +17437,14 @@
           ],
           "canais_venda": [
             {
-              "canal": "Nao atribuido",
-              "tipo": "unmatched",
+              "canal": "Organico",
+              "tipo": "organic",
               "pedidos": 0,
               "receita": 0
             },
             {
-              "canal": "Direto",
-              "tipo": "other",
+              "canal": "Nao atribuido",
+              "tipo": "unmatched",
               "pedidos": 0,
               "receita": 0
             },
@@ -17486,8 +17455,8 @@
               "receita": 0
             },
             {
-              "canal": "Organico",
-              "tipo": "organic",
+              "canal": "Direto",
+              "tipo": "other",
               "pedidos": 0,
               "receita": 0
             }
@@ -17639,22 +17608,16 @@
           ],
           "canais_venda": [
             {
-              "canal": "Organico",
-              "tipo": "organic",
-              "pedidos": 1,
-              "receita": 698
-            },
-            {
               "canal": "Nao atribuido",
               "tipo": "unmatched",
               "pedidos": 1,
               "receita": 698
             },
             {
-              "canal": "Midia paga",
-              "tipo": "paid",
-              "pedidos": 0,
-              "receita": 0
+              "canal": "Organico",
+              "tipo": "organic",
+              "pedidos": 1,
+              "receita": 698
             },
             {
               "canal": "Direto",
@@ -17665,6 +17628,12 @@
             {
               "canal": "Outro atribuido",
               "tipo": "other",
+              "pedidos": 0,
+              "receita": 0
+            },
+            {
+              "canal": "Midia paga",
+              "tipo": "paid",
               "pedidos": 0,
               "receita": 0
             }
@@ -17746,20 +17715,20 @@
         {
           "data": "2026-11-27",
           "meta_receita": 763200.31,
-          "realizado_receita": 659983.23,
+          "realizado_receita": 659524.23,
           "meta_pedidos": 1272,
-          "realizado_pedidos": 1340,
+          "realizado_pedidos": 1339,
           "meta_investimento": 147916.57,
           "investimento_realizado": 118172.32,
           "investimento_aquisicao": 131491.6,
           "sessoes_aquisicao": 38157,
-          "pedidos_aquisicao": 1340,
-          "receita_aquisicao": 659983.23,
-          "novos_clientes_aquisicao": 912,
+          "pedidos_aquisicao": 1339,
+          "receita_aquisicao": 659524.23,
+          "novos_clientes_aquisicao": 911,
           "roas_meta": 5.16,
-          "roas_realizado": 5.584922341,
+          "roas_realizado": 5.581038182,
           "cps_aquisicao": 3.446067563,
-          "roas_aquisicao": 5.019204497,
+          "roas_aquisicao": 5.015713779,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
@@ -17767,11 +17736,11 @@
               "canal": "Meta Ads 1",
               "investimento": 104550.0525,
               "sessoes": 20776,
-              "pedidos": 500,
-              "receita": 222192.78,
-              "novos_clientes": 396,
+              "pedidos": 499,
+              "receita": 221733.78,
+              "novos_clientes": 395,
               "cps": 5.032251276,
-              "roas": 2.125228775
+              "roas": 2.120838533
             },
             {
               "canal": "Meta Ads 2",
@@ -18044,77 +18013,77 @@
       "modelo_id": null,
       "linha": null,
       "meta_receita": 3500381.84,
-      "realizado_receita": 2409033.95,
+      "realizado_receita": 2476627.73,
       "meta_pedidos": 5868,
-      "realizado_pedidos": 3363,
+      "realizado_pedidos": 3512,
       "meta_pares": null,
       "realizado_pares": null,
-      "atingimento": 0.68822,
+      "atingimento": 0.707531,
       "goal_scope": "shopify_geral",
       "version_id": "2026-12_shopify_geral_published_20261204114805",
       "month_label": "Dezembro 2026",
       "dias_meta_receita": 31,
-      "dias_realizado_receita": 28,
-      "realizado_ate": "2026-12-28",
+      "dias_realizado_receita": 29,
+      "realizado_ate": "2026-12-29",
       "meta_investimento": 866210.32,
-      "investimento_realizado": 718382.65,
-      "investimento_aquisicao": 795637.99625,
-      "sessoes_aquisicao": 432172,
-      "pedidos_aquisicao": 3363,
-      "receita_aquisicao": 2409033.95,
-      "novos_clientes_aquisicao": 2257,
-      "cps_aquisicao": 1.841021622,
-      "roas_aquisicao": 3.02780154,
+      "investimento_realizado": 732894.56,
+      "investimento_aquisicao": 811481.54875,
+      "sessoes_aquisicao": 444810,
+      "pedidos_aquisicao": 3512,
+      "receita_aquisicao": 2476627.73,
+      "novos_clientes_aquisicao": 2336,
+      "cps_aquisicao": 1.824332971,
+      "roas_aquisicao": 3.051982801,
       "canais_aquisicao": [
         {
           "canal": "Meta Ads 1",
-          "investimento": 573816.465,
-          "sessoes": 239636,
-          "pedidos": 1141,
-          "receita": 875282.81,
-          "novos_clientes": 984,
-          "cps": 2.394533647,
-          "roas": 1.525370678
+          "investimento": 583042.5225,
+          "sessoes": 244339,
+          "pedidos": 1168,
+          "receita": 889063.22,
+          "novos_clientes": 1004,
+          "cps": 2.386203277,
+          "roas": 1.524868574
         },
         {
           "canal": "Meta Ads 2",
-          "investimento": 120939.85125,
-          "sessoes": 50510,
-          "pedidos": 162,
-          "receita": 109513.92,
+          "investimento": 124162.97625,
+          "sessoes": 52243,
+          "pedidos": 166,
+          "receita": 111242.3,
           "novos_clientes": 0,
-          "cps": 2.394374406,
-          "roas": 0.905523852
+          "cps": 2.376643306,
+          "roas": 0.89593777
         },
         {
           "canal": "Google Ads",
-          "investimento": 44154.19,
-          "sessoes": 9446,
-          "pedidos": 102,
-          "receita": 57679.33,
-          "novos_clientes": 77,
-          "cps": 4.674379632,
-          "roas": 1.306316116
+          "investimento": 45723.47,
+          "sessoes": 9912,
+          "pedidos": 112,
+          "receita": 61430.58,
+          "novos_clientes": 86,
+          "cps": 4.61294088,
+          "roas": 1.343524015
         },
         {
           "canal": "Criteo",
-          "investimento": 29775.07,
-          "sessoes": 17420,
-          "pedidos": 67,
-          "receita": 42283.94,
-          "novos_clientes": 36,
-          "cps": 1.709246269,
-          "roas": 1.420112195
+          "investimento": 31224.64,
+          "sessoes": 19450,
+          "pedidos": 80,
+          "receita": 46748.44,
+          "novos_clientes": 42,
+          "cps": 1.605379949,
+          "roas": 1.497165059
         },
         {
           "canal": "Outros",
-          "investimento": 26952.42,
-          "sessoes": 115160,
-          "pedidos": 1891,
-          "receita": 1324273.95,
-          "novos_clientes": 1160,
-          "cps": 0.234043244,
-          "roas": 49.133767951
+          "investimento": 27327.94,
+          "sessoes": 118866,
+          "pedidos": 1986,
+          "receita": 1368143.19,
+          "novos_clientes": 1204,
+          "cps": 0.22990544,
+          "roas": 50.063897608
         }
       ],
       "daily": [
@@ -19740,20 +19709,20 @@
         {
           "data": "2026-12-23",
           "meta_receita": 79959.22,
-          "realizado_receita": 38149.59,
+          "realizado_receita": 36655.59,
           "meta_pedidos": 134,
-          "realizado_pedidos": 56,
+          "realizado_pedidos": 55,
           "meta_investimento": 19786.84,
           "investimento_realizado": 17844.64,
           "investimento_aquisicao": 19613.51875,
           "sessoes_aquisicao": 9822,
-          "pedidos_aquisicao": 56,
-          "receita_aquisicao": 38149.59,
-          "novos_clientes_aquisicao": 36,
+          "pedidos_aquisicao": 55,
+          "receita_aquisicao": 36655.59,
+          "novos_clientes_aquisicao": 35,
           "roas_meta": 4.04,
-          "roas_realizado": 2.137873894,
+          "roas_realizado": 2.054151275,
           "cps_aquisicao": 1.996896635,
-          "roas_aquisicao": 1.945066078,
+          "roas_aquisicao": 1.868894127,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
@@ -19761,11 +19730,11 @@
               "canal": "Meta Ads 1",
               "investimento": 12728.66625,
               "sessoes": 4470,
-              "pedidos": 12,
-              "receita": 9634.57,
-              "novos_clientes": 13,
+              "pedidos": 11,
+              "receita": 8140.57,
+              "novos_clientes": 12,
               "cps": 2.847576342,
-              "roas": 0.756919053
+              "roas": 0.63954619
             },
             {
               "canal": "Meta Ads 2",
@@ -19813,20 +19782,20 @@
         {
           "data": "2026-12-24",
           "meta_receita": 79959.22,
-          "realizado_receita": 46661.09,
+          "realizado_receita": 45567.09,
           "meta_pedidos": 134,
-          "realizado_pedidos": 60,
+          "realizado_pedidos": 59,
           "meta_investimento": 19786.84,
           "investimento_realizado": 15194.02,
           "investimento_aquisicao": 16641.3925,
           "sessoes_aquisicao": 9311,
-          "pedidos_aquisicao": 60,
-          "receita_aquisicao": 46661.09,
-          "novos_clientes_aquisicao": 36,
+          "pedidos_aquisicao": 59,
+          "receita_aquisicao": 45567.09,
+          "novos_clientes_aquisicao": 35,
           "roas_meta": 4.04,
-          "roas_realizado": 3.071016755,
+          "roas_realizado": 2.999014744,
           "cps_aquisicao": 1.787283052,
-          "roas_aquisicao": 2.803917401,
+          "roas_aquisicao": 2.73817771,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
@@ -19834,11 +19803,11 @@
               "canal": "Meta Ads 1",
               "investimento": 10023.165,
               "sessoes": 3511,
-              "pedidos": 23,
-              "receita": 21681.31,
-              "novos_clientes": 15,
+              "pedidos": 22,
+              "receita": 20587.31,
+              "novos_clientes": 14,
               "cps": 2.854789234,
-              "roas": 2.163120132
+              "roas": 2.053972972
             },
             {
               "canal": "Meta Ads 2",
@@ -19959,20 +19928,20 @@
         {
           "data": "2026-12-26",
           "meta_receita": 79959.22,
-          "realizado_receita": 77168.21,
+          "realizado_receita": 76904.85,
           "meta_pedidos": 134,
-          "realizado_pedidos": 173,
+          "realizado_pedidos": 172,
           "meta_investimento": 19786.84,
           "investimento_realizado": 10599.66,
           "investimento_aquisicao": 11612.67625,
           "sessoes_aquisicao": 8661,
-          "pedidos_aquisicao": 173,
-          "receita_aquisicao": 77168.21,
-          "novos_clientes_aquisicao": 90,
+          "pedidos_aquisicao": 172,
+          "receita_aquisicao": 76904.85,
+          "novos_clientes_aquisicao": 89,
           "roas_meta": 4.04,
-          "roas_realizado": 7.280253329,
+          "roas_realizado": 7.255407249,
           "cps_aquisicao": 1.34080086,
-          "roas_aquisicao": 6.645170186,
+          "roas_aquisicao": 6.622491521,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
@@ -20000,11 +19969,11 @@
               "canal": "Google Ads",
               "investimento": 1529.25,
               "sessoes": 440,
-              "pedidos": 6,
-              "receita": 2054.3,
-              "novos_clientes": 6,
+              "pedidos": 5,
+              "receita": 1790.94,
+              "novos_clientes": 5,
               "cps": 3.475568182,
-              "roas": 1.343338238
+              "roas": 1.1711231
             },
             {
               "canal": "Criteo",
@@ -20036,38 +20005,38 @@
           "meta_pedidos": 134,
           "realizado_pedidos": 151,
           "meta_investimento": 19786.84,
-          "investimento_realizado": 14618.96,
-          "investimento_aquisicao": 16148.41625,
+          "investimento_realizado": 14635.62,
+          "investimento_aquisicao": 16166.66375,
           "sessoes_aquisicao": 10667,
           "pedidos_aquisicao": 151,
           "receita_aquisicao": 71244.13,
-          "novos_clientes_aquisicao": 80,
+          "novos_clientes_aquisicao": 79,
           "roas_meta": 4.04,
-          "roas_realizado": 4.873406179,
-          "cps_aquisicao": 1.513866715,
-          "roas_aquisicao": 4.411833885,
+          "roas_realizado": 4.86785869,
+          "cps_aquisicao": 1.515577365,
+          "roas_aquisicao": 4.406854197,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
             {
               "canal": "Meta Ads 1",
-              "investimento": 10391.92875,
-              "sessoes": 4693,
+              "investimento": 10407.0825,
+              "sessoes": 4668,
               "pedidos": 51,
               "receita": 26009.28,
               "novos_clientes": 41,
-              "cps": 2.214346633,
-              "roas": 2.502834712
+              "cps": 2.229452121,
+              "roas": 2.499190335
             },
             {
               "canal": "Meta Ads 2",
-              "investimento": 3369.2175,
-              "sessoes": 1660,
+              "investimento": 3372.31125,
+              "sessoes": 1685,
               "pedidos": 6,
               "receita": 3456.73,
               "novos_clientes": 0,
-              "cps": 2.029649096,
-              "roas": 1.025974132
+              "cps": 2.001371662,
+              "roas": 1.025032906
             },
             {
               "canal": "Google Ads",
@@ -20095,7 +20064,7 @@
               "sessoes": 3151,
               "pedidos": 79,
               "receita": 36013.92,
-              "novos_clientes": 30,
+              "novos_clientes": 29,
               "cps": 0.022399238,
               "roas": 5.102567
             }
@@ -20105,72 +20074,72 @@
         {
           "data": "2026-12-28",
           "meta_receita": 112915.32,
-          "realizado_receita": 3465.16,
+          "realizado_receita": 67757.56,
           "meta_pedidos": 189,
-          "realizado_pedidos": 9,
+          "realizado_pedidos": 148,
           "meta_investimento": 27942.21,
-          "investimento_realizado": 1369.23,
-          "investimento_aquisicao": 1566.8375,
-          "sessoes_aquisicao": 1132,
-          "pedidos_aquisicao": 9,
-          "receita_aquisicao": 3465.16,
-          "novos_clientes_aquisicao": 7,
+          "investimento_realizado": 14514.68,
+          "investimento_aquisicao": 15922.665,
+          "sessoes_aquisicao": 12713,
+          "pedidos_aquisicao": 148,
+          "receita_aquisicao": 67757.56,
+          "novos_clientes_aquisicao": 82,
           "roas_meta": 4.04,
-          "roas_realizado": 2.530736253,
-          "cps_aquisicao": 1.384132067,
-          "roas_aquisicao": 2.211563101,
+          "roas_realizado": 4.668209013,
+          "cps_aquisicao": 1.252471093,
+          "roas_aquisicao": 4.255415786,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
           "canais_aquisicao": [
             {
               "canal": "Meta Ads 1",
-              "investimento": 954.945,
-              "sessoes": 532,
-              "pedidos": 0,
-              "receita": 0,
-              "novos_clientes": 1,
-              "cps": 1.795009398,
-              "roas": 0
+              "investimento": 9375.12,
+              "sessoes": 4782,
+              "pedidos": 25,
+              "receita": 14950.19,
+              "novos_clientes": 20,
+              "cps": 1.960501882,
+              "roas": 1.594666522
             },
             {
               "canal": "Meta Ads 2",
-              "investimento": 285.6825,
-              "sessoes": 188,
-              "pedidos": 1,
-              "receita": 274.14,
+              "investimento": 3296.565,
+              "sessoes": 1773,
+              "pedidos": 5,
+              "receita": 2002.52,
               "novos_clientes": 0,
-              "cps": 1.519587766,
-              "roas": 0.959596755
+              "cps": 1.859314721,
+              "roas": 0.607456549
             },
             {
               "canal": "Google Ads",
-              "investimento": 144.72,
-              "sessoes": 47,
-              "pedidos": 2,
-              "receita": 550.52,
-              "novos_clientes": 2,
-              "cps": 3.079148936,
-              "roas": 3.804035379
-            },
-            {
-              "canal": "Outros",
-              "investimento": 139.17,
-              "sessoes": 309,
-              "pedidos": 6,
-              "receita": 2640.5,
-              "novos_clientes": 4,
-              "cps": 0.45038835,
-              "roas": 18.973198247
+              "investimento": 1546.32,
+              "sessoes": 456,
+              "pedidos": 12,
+              "receita": 4257.35,
+              "novos_clientes": 11,
+              "cps": 3.391052632,
+              "roas": 2.753214082
             },
             {
               "canal": "Criteo",
-              "investimento": 42.32,
-              "sessoes": 56,
-              "pedidos": 0,
-              "receita": 0,
-              "novos_clientes": 0,
-              "cps": 0.755714286,
-              "roas": 0
+              "investimento": 1440.03,
+              "sessoes": 1972,
+              "pedidos": 13,
+              "receita": 4464.5,
+              "novos_clientes": 6,
+              "cps": 0.730238337,
+              "roas": 3.100282633
+            },
+            {
+              "canal": "Outros",
+              "investimento": 264.63,
+              "sessoes": 3730,
+              "pedidos": 93,
+              "receita": 42083,
+              "novos_clientes": 45,
+              "cps": 0.070946381,
+              "roas": 1.590258
             }
           ],
           "canais_venda": []
@@ -20178,23 +20147,74 @@
         {
           "data": "2026-12-29",
           "meta_receita": 112915.32,
-          "realizado_receita": null,
+          "realizado_receita": 6152.74,
           "meta_pedidos": 189,
-          "realizado_pedidos": null,
+          "realizado_pedidos": 13,
           "meta_investimento": 27942.21,
-          "investimento_realizado": null,
-          "investimento_aquisicao": null,
-          "sessoes_aquisicao": null,
-          "pedidos_aquisicao": null,
-          "receita_aquisicao": null,
-          "novos_clientes_aquisicao": null,
+          "investimento_realizado": 1349.8,
+          "investimento_aquisicao": 1469.4775,
+          "sessoes_aquisicao": 1057,
+          "pedidos_aquisicao": 13,
+          "receita_aquisicao": 6152.74,
+          "novos_clientes_aquisicao": 8,
           "roas_meta": 4.04,
-          "roas_realizado": null,
-          "cps_aquisicao": null,
-          "roas_aquisicao": null,
+          "roas_realizado": 4.558260483,
+          "cps_aquisicao": 1.390234153,
+          "roas_aquisicao": 4.18702566,
           "receita_venda_canal": null,
           "pedidos_venda_canal": null,
-          "canais_aquisicao": [],
+          "canais_aquisicao": [
+            {
+              "canal": "Meta Ads 1",
+              "investimento": 790.72875,
+              "sessoes": 478,
+              "pedidos": 4,
+              "receita": 1418.22,
+              "novos_clientes": 3,
+              "cps": 1.654244247,
+              "roas": 1.793560687
+            },
+            {
+              "canal": "Outros",
+              "investimento": 250.06,
+              "sessoes": 285,
+              "pedidos": 8,
+              "receita": 4426.74,
+              "novos_clientes": 4,
+              "cps": 0.877403509,
+              "roas": 17.702711349
+            },
+            {
+              "canal": "Meta Ads 2",
+              "investimento": 209.14875,
+              "sessoes": 123,
+              "pedidos": 0,
+              "receita": 0,
+              "novos_clientes": 0,
+              "cps": 1.700396341,
+              "roas": 0
+            },
+            {
+              "canal": "Google Ads",
+              "investimento": 167.68,
+              "sessoes": 57,
+              "pedidos": 1,
+              "receita": 307.78,
+              "novos_clientes": 1,
+              "cps": 2.941754386,
+              "roas": 1.835520038
+            },
+            {
+              "canal": "Criteo",
+              "investimento": 51.86,
+              "sessoes": 114,
+              "pedidos": 0,
+              "receita": 0,
+              "novos_clientes": 0,
+              "cps": 0.454912281,
+              "roas": 0
+            }
+          ],
           "canais_venda": []
         },
         {
